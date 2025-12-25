@@ -1,0 +1,96 @@
+{
+  "hash": "3a1f010a",
+  "configHash": "de4f0022",
+  "lockfileHash": "77a710e5",
+  "browserHash": "62ff2333",
+  "optimized": {
+    "jspdf-autotable": {
+      "src": "../../node_modules/jspdf-autotable/dist/jspdf.plugin.autotable.js",
+      "file": "jspdf-autotable.js",
+      "fileHash": "4eee44bd",
+      "needsInterop": true
+    },
+    "jspdf": {
+      "src": "../../node_modules/jspdf/dist/jspdf.es.min.js",
+      "file": "jspdf.js",
+      "fileHash": "1d3c5e09",
+      "needsInterop": false
+    },
+    "lucide-react": {
+      "src": "../../node_modules/lucide-react/dist/esm/lucide-react.js",
+      "file": "lucide-react.js",
+      "fileHash": "f2e2b010",
+      "needsInterop": false
+    },
+    "papaparse": {
+      "src": "../../node_modules/papaparse/papaparse.min.js",
+      "file": "papaparse.js",
+      "fileHash": "78963c1c",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "76788290",
+      "needsInterop": true
+    },
+    "react-hot-toast": {
+      "src": "../../node_modules/react-hot-toast/dist/index.mjs",
+      "file": "react-hot-toast.js",
+      "fileHash": "796c7858",
+      "needsInterop": false
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.js",
+      "file": "react-router-dom.js",
+      "fileHash": "19fe14aa",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "de644b0b",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "122b170d",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-Ctb4KprR": {
+      "file": "chunk-Ctb4KprR.js",
+      "isDynamicEntry": false
+    },
+    "html2canvas-gz0tXJ29": {
+      "file": "html2canvas-gz0tXJ29.js",
+      "isDynamicEntry": true
+    },
+    "index.es-C5X4PDqH": {
+      "file": "index.es-C5X4PDqH.js",
+      "isDynamicEntry": true
+    },
+    "jspdf.es.min-1ZZ9ZUYk": {
+      "file": "jspdf.es.min-1ZZ9ZUYk.js",
+      "isDynamicEntry": false
+    },
+    "purify-BATJKp4a": {
+      "file": "purify-BATJKp4a.js",
+      "isDynamicEntry": true
+    },
+    "react-CKjVbPy7": {
+      "file": "react-CKjVbPy7.js",
+      "isDynamicEntry": false
+    },
+    "react-dom-DikiTFSM": {
+      "file": "react-dom-DikiTFSM.js",
+      "isDynamicEntry": false
+    },
+    "typeof-DeB0QMeV": {
+      "file": "typeof-DeB0QMeV.js",
+      "isDynamicEntry": false
+    }
+  }
+}
